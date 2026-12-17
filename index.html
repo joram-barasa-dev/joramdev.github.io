@@ -4,166 +4,370 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Joram Barasa — Software Developer, Backend Engineer and IT Automation Specialist.">
-  <title>Joram Barasa | Software Developer</title>
+  <meta name="theme-color" content="#0b0e0c">
+  <meta name="description" content="Joram Barasa — Software development, backend engineering, CRM and IT automation. Explore selected projects and experience.">
+  <title>Joram Barasa — Software & Systems Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+  <div class="top-line"></div>
+
   <header class="navbar">
-    <a class="logo" href="#home">JB<span>.</span></a>
-    <nav>
+    <a href="#home" class="logo">JB<span>.</span></a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+
+    <nav id="navMenu">
       <a href="#about">About</a>
-      <a href="#skills">Skills</a>
-      <a href="#projects">Projects</a>
+      <a href="#expertise">Expertise</a>
+      <a href="#work">Selected work</a>
       <a href="#experience">Experience</a>
-      <a href="#contact">Contact</a>
+      <a href="#contact" class="nav-contact">Let's talk <span>↗</span></a>
     </nav>
   </header>
 
   <main>
-    <section class="hero" id="home">
-      <p class="eyebrow">SOFTWARE DEVELOPMENT · BACKEND · AUTOMATION</p>
-      <h1>Building practical<br>technology solutions<span>.</span></h1>
-      <p class="intro">
-        I'm Joram Barasa, a technology professional interested in backend
-        development, business systems, integrations and automation.
-        I enjoy turning complex problems into useful digital solutions.
-      </p>
-      <div class="hero-buttons">
-        <a class="button primary" href="#projects">Explore my work</a>
-        <a class="button secondary" href="#contact">Get in touch</a>
+    <!-- HERO -->
+    <section class="hero page-width" id="home">
+      <div class="hero-copy">
+        <div class="availability">
+          <span class="status-dot"></span>
+          TECHNOLOGY · ENGINEERING · AUTOMATION
+        </div>
+
+        <p class="hero-kicker">HELLO, I'M JORAM BARASA</p>
+
+        <h1>
+          I build digital<br>
+          systems that<br>
+          <span>solve real problems.</span>
+        </h1>
+
+        <p class="hero-description">
+          Software development, backend systems and business automation.
+          I enjoy connecting technology, data and people to create practical solutions.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#work" class="button button-primary">Explore my work <span>↘</span></a>
+          <a href="#contact" class="button button-quiet">Get in touch <span>↗</span></a>
+        </div>
       </div>
-      <p class="location">Based in Nairobi, Kenya</p>
-    </section>
 
-    <section class="section" id="about">
-      <p class="eyebrow">01 / ABOUT</p>
-      <h2>A little about me</h2>
-      <p class="section-text">
-        I hold a Bachelor of Science in Mathematics and Computer Science
-        from Kirinyaga University. My interests include software engineering,
-        backend systems, data management and IT automation.
-      </p>
-      <p class="section-text">
-        I have experience supporting business technology environments,
-        configuring CRM systems, improving workflows and working with
-        software integrations. I am continuously developing my technical
-        skills through practical projects and learning.
-      </p>
-    </section>
+      <div class="hero-side">
+        <div class="orbit-art" aria-hidden="true">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="orbit orbit-three"></div>
+          <div class="orbit-core">JB<span>.</span></div>
+          <span class="orbit-label label-top">BUILD / 01</span>
+          <span class="orbit-label label-bottom">THINK · CREATE · IMPROVE</span>
+        </div>
 
-    <section class="section" id="skills">
-      <p class="eyebrow">02 / SKILLS</p>
-      <h2>Technical toolkit</h2>
-      <div class="skill-grid">
-        <div class="skill-card">
-          <h3>Programming</h3>
-          <p>Python · JavaScript · SQL · HTML · CSS</p>
+        <div class="hero-side-note">
+          <span class="mono">BASED IN</span>
+          <strong>Nairobi, Kenya</strong>
+          <span class="mono">OPEN TO MEANINGFUL OPPORTUNITIES</span>
         </div>
-        <div class="skill-card">
-          <h3>Backend & Systems</h3>
-          <p>REST APIs · Node.js · Express · Database fundamentals</p>
-        </div>
-        <div class="skill-card">
-          <h3>Business Technology</h3>
-          <p>CRM configuration · ERP systems · Workflow automation</p>
-        </div>
-        <div class="skill-card">
-          <h3>Tools & Platforms</h3>
-          <p>Git · GitHub · Microsoft 365 · Google Sheets</p>
-        </div>
+      </div>
+
+      <div class="hero-bottom">
+        <span>SCROLL TO EXPLORE</span>
+        <span class="scroll-line"></span>
+        <span>01 — 06</span>
       </div>
     </section>
 
-    <section class="section" id="projects">
-      <p class="eyebrow">03 / PROJECTS</p>
-      <h2>Selected projects</h2>
-      <div class="project-grid">
-        <article class="project-card">
-          <span class="project-number">PROJECT 01</span>
-          <h3>Campaigns Dashboard</h3>
+    <!-- INTRO -->
+    <section class="intro-section section-wrap" id="about">
+      <div class="section-index">
+        <span>01</span>
+        <span>THE PERSON BEHIND THE WORK</span>
+      </div>
+
+      <div class="intro-content">
+        <p class="section-overline">ABOUT ME</p>
+        <h2>Curiosity meets<br><span>practical engineering.</span></h2>
+        <div class="intro-columns">
           <p>
-            A dashboard project focused on presenting campaign information
-            through a structured interface and useful data views.
+            I am a technology professional with a background in Mathematics
+            and Computer Science. My interests sit at the intersection of
+            software engineering, business systems, data and automation.
           </p>
-          <p class="tags">Dashboard · JavaScript · Data</p>
-          <a href="https://github.com/" target="_blank" rel="noopener">View on GitHub ↗</a>
+          <p>
+            My experience includes CRM configuration, IT operations,
+            workflow improvement and software projects. I value thoughtful
+            problem-solving, continuous learning and technology that makes
+            everyday work better.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERTISE -->
+    <section class="expertise-section section-wrap" id="expertise">
+      <div class="section-index">
+        <span>02</span>
+        <span>WHAT I WORK WITH</span>
+      </div>
+
+      <div class="section-heading">
+        <p class="section-overline">CAPABILITIES</p>
+        <h2>My technical<br><span>toolkit.</span></h2>
+      </div>
+
+      <div class="expertise-list">
+        <article class="expertise-row">
+          <span class="expertise-number">01</span>
+          <div>
+            <h3>Software development</h3>
+            <p>Building web interfaces, application features and practical software solutions.</p>
+          </div>
+          <span class="expertise-arrow">↗</span>
         </article>
 
-        <article class="project-card">
-          <span class="project-number">PROJECT 02</span>
-          <h3>Omni Channel ERP & CRM</h3>
-          <p>
-            A business systems concept bringing customer management,
-            operational workflows and business information into one platform.
-          </p>
-          <p class="tags">ERP · CRM · Business Automation</p>
-          <a href="https://github.com/" target="_blank" rel="noopener">View on GitHub ↗</a>
+        <article class="expertise-row">
+          <span class="expertise-number">02</span>
+          <div>
+            <h3>Backend & integrations</h3>
+            <p>Application logic, APIs, data flows and connecting different systems.</p>
+          </div>
+          <span class="expertise-arrow">↗</span>
         </article>
 
-        <article class="project-card">
-          <span class="project-number">PROJECT 03</span>
-          <h3>Business Messaging Automation</h3>
-          <p>
-            An automation project exploring messaging workflows,
-            product information and integrations with business data sources.
-          </p>
-          <p class="tags">Node.js · APIs · Automation</p>
-          <a href="https://github.com/" target="_blank" rel="noopener">View on GitHub ↗</a>
+        <article class="expertise-row">
+          <span class="expertise-number">03</span>
+          <div>
+            <h3>CRM, ERP & automation</h3>
+            <p>Business workflows, CRM configuration, operational systems and process improvement.</p>
+          </div>
+          <span class="expertise-arrow">↗</span>
+        </article>
+
+        <article class="expertise-row">
+          <span class="expertise-number">04</span>
+          <div>
+            <h3>Data & problem solving</h3>
+            <p>Structured data, SQL, spreadsheets and analytical thinking.</p>
+          </div>
+          <span class="expertise-arrow">↗</span>
         </article>
       </div>
-      <p class="note">
-        Project links are placeholders. Replace them with the actual
-        repositories before publishing.
-      </p>
-    </section>
 
-    <section class="section" id="experience">
-      <p class="eyebrow">04 / EXPERIENCE</p>
-      <h2>Professional journey</h2>
-      <div class="timeline-item">
-        <span>2026 – Present</span>
-        <h3>CRM Configuration Specialist</h3>
-        <p class="company">Calltronix</p>
-        <p>CRM configuration, workflow management, data structures and business process support.</p>
-      </div>
-      <div class="timeline-item">
-        <span>2026</span>
-        <h3>IT & Automation Support Officer</h3>
-        <p class="company">Nairobi Central Hardware Ltd.</p>
-        <p>IT support, business systems, automation and technology operations.</p>
+      <div class="technology-strip">
+        <span class="mono">TECHNOLOGIES & TOOLS</span>
+        <div class="tech-tags">
+          <span>Python</span><span>JavaScript</span><span>SQL</span>
+          <span>Node.js</span><span>HTML</span><span>CSS</span>
+          <span>Git</span><span>GitHub</span><span>REST APIs</span>
+          <span>Microsoft 365</span>
+        </div>
       </div>
     </section>
 
-    <section class="section" id="education">
-      <p class="eyebrow">05 / EDUCATION</p>
-      <h2>Education</h2>
-      <div class="timeline-item">
-        <span>2025</span>
-        <h3>BSc Mathematics and Computer Science</h3>
-        <p class="company">Kirinyaga University</p>
-        <p>Second Class Honours, Upper Division.</p>
+    <!-- PROJECTS -->
+    <section class="work-section section-wrap" id="work">
+      <div class="section-index">
+        <span>03</span>
+        <span>A SELECTION OF MY WORK</span>
+      </div>
+
+      <div class="work-heading">
+        <div>
+          <p class="section-overline">SELECTED PROJECTS</p>
+          <h2>Ideas into<br><span>working products.</span></h2>
+        </div>
+        <p class="work-intro">
+          A selection of web applications and technology projects.
+          Explore the live versions below.
+        </p>
+      </div>
+
+      <div class="project-list">
+
+        <article class="project">
+          <div class="project-visual visual-catalogue">
+            <span class="visual-label">01 / BUSINESS SYSTEMS</span>
+            <div class="visual-window">
+              <div class="window-top"><i></i><i></i><i></i><span>SALES CATALOGUE</span></div>
+              <div class="catalogue-preview">
+                <div class="preview-sidebar"></div>
+                <div class="preview-content">
+                  <div class="preview-heading"></div>
+                  <div class="preview-cards"><i></i><i></i><i></i></div>
+                  <div class="preview-lines"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-meta"><span>01</span><span>BUSINESS TECHNOLOGY</span></div>
+            <h3>NCH Sales Catalogue</h3>
+            <p>A web-based sales catalogue project for presenting business product information.</p>
+            <div class="project-tags"><span>Web application</span><span>Business systems</span><span>Catalogue</span></div>
+            <a class="project-link" href="https://nch-sales-catalogue-six.vercel.app/" target="_blank" rel="noopener noreferrer">Explore live project <span>↗</span></a>
+          </div>
+        </article>
+
+        <article class="project project-reverse">
+          <div class="project-visual visual-ticket">
+            <span class="visual-label">02 / IT OPERATIONS</span>
+            <div class="ticket-preview">
+              <div class="ticket-top"><span>IT SERVICE DESK</span><span class="ticket-status">● ACTIVE</span></div>
+              <div class="ticket-title">Support overview</div>
+              <div class="ticket-stats"><i></i><i></i><i></i></div>
+              <div class="ticket-row"></div><div class="ticket-row short"></div><div class="ticket-row"></div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-meta"><span>02</span><span>WORKFLOW MANAGEMENT</span></div>
+            <h3>NCH IT Ticket Portal</h3>
+            <p>An IT support portal project focused on organising service requests and support workflows.</p>
+            <div class="project-tags"><span>IT support</span><span>Workflow</span><span>Web application</span></div>
+            <a class="project-link" href="https://nch-it-ticket-portal.vercel.app/" target="_blank" rel="noopener noreferrer">Explore live project <span>↗</span></a>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project-visual visual-pawa">
+            <span class="visual-label">03 / DIGITAL PRODUCT</span>
+            <div class="pawa-art">
+              <span class="pawa-symbol">P.</span>
+              <span class="pawa-caption">PAWA<br>FRONTEND EXPERIENCE</span>
+              <div class="pawa-shape"></div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-meta"><span>03</span><span>WEB DEVELOPMENT</span></div>
+            <h3>PAWA</h3>
+            <p>A deployed frontend project. Visit the live experience to explore its interface and features.</p>
+            <div class="project-tags"><span>Frontend</span><span>Web development</span></div>
+            <a class="project-link" href="https://pawa-frontend-fr78.vercel.app/" target="_blank" rel="noopener noreferrer">Explore live project <span>↗</span></a>
+          </div>
+        </article>
+
+        <article class="project project-reverse">
+          <div class="project-visual visual-sema">
+            <span class="visual-label">04 / AI & TECHNOLOGY</span>
+            <div class="sema-art">
+              <div class="sema-orb">S</div>
+              <div class="sema-rings"></div>
+              <span>SEMA AI</span>
+              <small>LANGUAGE · INTELLIGENCE · CONNECTION</small>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-meta"><span>04</span><span>ARTIFICIAL INTELLIGENCE</span></div>
+            <h3>Sema AI</h3>
+            <p>An AI-focused digital product exploring language technology and conversational experiences.</p>
+            <div class="project-tags"><span>AI</span><span>Digital product</span><span>Web application</span></div>
+            <a class="project-link" href="https://sema-ai-theta.vercel.app/" target="_blank" rel="noopener noreferrer">Explore live project <span>↗</span></a>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project-visual visual-kindred">
+            <span class="visual-label">05 / SOCIAL TECHNOLOGY</span>
+            <div class="kindred-art">
+              <div class="kindred-mark">k<span>.</span></div>
+              <p>MEANINGFUL<br>CONNECTIONS</p>
+              <div class="kindred-circle circle-one"></div>
+              <div class="kindred-circle circle-two"></div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-meta"><span>05</span><span>WEB APPLICATION</span></div>
+            <h3>Kindred</h3>
+            <p>A deployed dating and connection platform. Explore the live product and its user experience.</p>
+            <div class="project-tags"><span>Web application</span><span>Product development</span></div>
+            <a class="project-link" href="https://kindred-dating.vercel.app/" target="_blank" rel="noopener noreferrer">Explore live project <span>↗</span></a>
+          </div>
+        </article>
+
       </div>
     </section>
 
-    <section class="section contact" id="contact">
-      <p class="eyebrow">06 / CONTACT</p>
-      <h2>Let's build something useful.</h2>
-      <p class="section-text">
-        Interested in software development, backend engineering,
-        business systems and technology opportunities.
-      </p>
-      <div class="contact-links">
-        <a href="mailto:YOUR_EMAIL@example.com">Email ↗</a>
-        <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/" target="_blank" rel="noopener">LinkedIn ↗</a>
-        <a href="https://github.com/YOUR-GITHUB-USERNAME" target="_blank" rel="noopener">GitHub ↗</a>
+    <!-- EXPERIENCE -->
+    <section class="experience-section section-wrap" id="experience">
+      <div class="section-index">
+        <span>04</span>
+        <span>WHERE I'VE BEEN</span>
+      </div>
+
+      <div class="experience-content">
+        <div>
+          <p class="section-overline">EXPERIENCE & EDUCATION</p>
+          <h2>Learning by<br><span>doing the work.</span></h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-entry">
+            <span class="timeline-date">2026 — PRESENT</span>
+            <div>
+              <h3>CRM Configuration Specialist</h3>
+              <p class="timeline-company">Calltronix</p>
+              <p>CRM configuration, business workflows, data structures and system support.</p>
+            </div>
+          </article>
+
+          <article class="timeline-entry">
+            <span class="timeline-date">2026</span>
+            <div>
+              <h3>IT & Automation Support Officer</h3>
+              <p class="timeline-company">Nairobi Central Hardware Ltd.</p>
+              <p>IT operations, business systems, automation and technology support.</p>
+            </div>
+          </article>
+
+          <article class="timeline-entry">
+            <span class="timeline-date">2025</span>
+            <div>
+              <h3>BSc Mathematics & Computer Science</h3>
+              <p class="timeline-company">Kirinyaga University</p>
+              <p>Second Class Honours, Upper Division.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact-section section-wrap" id="contact">
+      <div class="section-index">
+        <span>05</span>
+        <span>THE NEXT CHAPTER</span>
+      </div>
+
+      <div class="contact-content">
+        <p class="section-overline">HAVE A PROJECT OR OPPORTUNITY?</p>
+        <h2>Let's make<br>something <span>matter.</span></h2>
+        <p class="contact-description">
+          I am interested in meaningful technology projects,
+          software engineering opportunities and collaborations.
+        </p>
+        <a href="mailto:YOUR_EMAIL@example.com" class="button button-primary contact-button">
+          Send me an email <span>↗</span>
+        </a>
+
+        <div class="social-links">
+          <a href="https://github.com/joram-barasa-dev" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          <a href="mailto:YOUR_EMAIL@example.com">Email ↗</a>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer>
-    <p>© <span id="year"></span> Joram Barasa. Built with purpose.</p>
+  <footer class="footer">
+    <a href="#home" class="logo">JB<span>.</span></a>
+    <p>Designed & built with purpose.</p>
+    <p>© <span id="year"></span> Joram Barasa</p>
   </footer>
 
   <script src="script.js"></script>
